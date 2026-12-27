@@ -1,0 +1,18 @@
+{
+  "id": "./index.html",
+  "name": "Dune Strike VR",
+  "short_name": "Dune Strike",
+  "description": "Desert search and destroy shooter for VR and desktop",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "categories": ["games"],
+  "background_color": "#3a2a18",
+  "theme_color": "#3a2a18",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
